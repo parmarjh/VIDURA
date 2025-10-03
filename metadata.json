@@ -1,0 +1,8 @@
+{
+  "name": "VidAura",
+  "description": "VidAura – Video + Aura, emphasizing magical AI effects.",
+  "requestFramePermissions": [
+    "camera",
+    "microphone"
+  ]
+}
